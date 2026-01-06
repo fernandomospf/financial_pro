@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/lenovo/Documentos/financa_pro/pages/%5B%5B...slug%5D%5D.tsx"],"sourcesContent":["import dynamic from \"next/dynamic\";\n\nconst App = dynamic(() => import(\"../src/App\"), { ssr: false });\n\nexport default function CatchAll() {\n  return <App />;\n}\n"],"names":[],"mappings":";;;;;AAAA;;;;AAEA,MAAM,MAAM,IAAA,mIAAO,EAAC;;;;;;IAA8B,KAAK;;AAExC,SAAS;IACtB,qBAAO,qKAAC;;;;;AACV"}}]
+}
